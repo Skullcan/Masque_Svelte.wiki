@@ -1,1 +1,1 @@
-Welcome to the Masque_Svelte wiki!
+Welcome to the Masque: Svelte wiki!
